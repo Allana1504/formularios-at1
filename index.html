@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="page">
+    <header>
+        <h1>Formulários </h1>
+    </header>
+
+    <main>
+        <form action="">
+            <fieldset class="informacoes-pessoais">
+                <legend>Informacôes pessoais</legend>
+
+                <div>
+                    <label for="nome">Nome completo: </label>
+                    <input type="" placeholder="Digite seu nome..." id="nome" required>
+                </div> 
+
+                <div>
+                    <label for="cpf">CPF: </label>
+                    <input type="number" placeholder="Digite seu CPF..." id="cpf" required>
+                </div>
+
+                <div>
+                    <label for="email">E-mail: </label>
+                    <input type="email" placeholder="Digite seu e-mail..." id="email" required>
+
+                </div>
+
+                <div>
+                    <label for="senha">Senha: </label>
+                    <input type="password" placeholder="Digite sua senha..." id="senha" required maxlength="10" minlength="6">
+                </div>
+
+                <div>
+                    <label for="foto">Foto de perfil: </label>
+                    <input type="file" id="foto" accept=".jpj,.jpeg,.png,.svg">
+                </div>
+
+                <div>
+                    <label for="nascimento">Data de nascimento: </label>
+                    <input type="date" id="nascimento" max="2013-12-31" required>
+                </div>
+            
+            </fieldset>
+
+            <fieldset class="gostos-pessoais">
+                <legend>Gostos pessoais / tamanho de camiseta</legend>
+
+                <div>
+                    <label for="cor">Cor preferida: </label>
+                    <input type="color" id="cor" >
+                </div>
+
+            
+            <div>
+                 <h2>Estilos musicais</h2>
+            </div>
+
+               <div>
+                    <input type="checkbox"  id="pop" >
+                    <label for="pop">Pop: </label>
+               </div>
+               <div>
+                    <input type="checkbox"  id="gospel" >
+                    <label for="gospel">Gospel: </label>
+               </div>
+               <div>
+                    <input type="checkbox"  id="funk" >
+                    <label for="funk">Funk: </label>
+               </div>
+               <div>
+                    <input type="checkbox"  id="sertanejo" >
+                    <label for="sertanejo">Sertanejo: </label>
+               </div>
+               <div>
+                    <input type="checkbox"  id="trap" >
+                    <label for="trap">Trap:</label>
+               </div>
+               <div>
+                <h2>Qual é a sua preferência?</h2>
+
+                <div>
+                   <input type="radio" id="doce" name="preferência">
+                   <label for="doce">Doce</label>
+               </div>
+               <div>
+                   <input type="radio" id="salgado" name="preferência">
+                   <label for="salgado">Salgado</label>
+               </div>
+               <div>
+                   <input type="radio" id="ambos" name="preferência">
+                   <label for="ambos">Ambos</label>
+               </div>
+   
+               
+   
+               <div>
+                   <label for="tamanho">Tamanho da sua camiseta</label>
+                   <select name="tamanho" id="tamanho">
+                    <option disabled selected>Selecione...</option>
+                       <option value="pp">PP</option>
+                       <option value="p">P</option>
+                       <option value="m">M</option>
+                       <option value="g">G</option>
+                       <option value="gg">GG</option>
+                       <option value="exg">EXG</option>
+                   </select>
+               </div>
+   
+               <div>
+                   <label for="">Faça um resumo sobre você:</label>
+                  
+                   <textarea name="resumo" id="resumo" cols="38" rows="10" spellcheck="true" placeholder="Digite seu resumo..."></textarea>
+               </div>
+           </div>
+              
+            </div>
+
+           
+            
+           
+            </fieldset>
+            <button>Enviar</button>
+        </form>
+    </main>
+</div>
+</body>
+</html>
